@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="communication.css">
+    <script src="communication.js" defer></script>
+
+</head>
+<body>  
+    <h1>GUI for communication</h1>
+
+    <div class="broker-options">
+     <h3>choose which boat to connect to</h3>
+        <select id="broker-select">
+            <option value="" disabled selected>--select a boat--</option>
+            <option>boat_1</option>
+            <option>boat_2</option>
+            <option>boat_3</option>
+            <option>boat_4</option>
+            <option>boat_5</option>
+            <option>boat_6</option>
+        </select>
+   </div>
+
+   <div class="status">
+     <h3>Status</h3>
+        <p id="status">await for connection.....</p>
+   </div> 
+
+   <div class="field-container">
+     <h3>message to the boat</h3>
+        <textarea name="msg_field" id="msg_field"></textarea>
+        <br>
+        <button onclick="commandValue()">Send</button>
+   </div>
+
+   <div class="add-boat">
+        <h3>add boat</h3>
+        <form>
+            <label for="name">name:</label>
+            <input type="text" name="name" id="name" required />
+            <br>
+            <label for="port">port number:</label>
+            <input type="number" name="port" id="port" required />
+            <br>
+            <label for="username">username:</label>
+            <input type="text" name="username" id="username">
+            <br>
+            <label for="password">password:</label>
+            <input type="password" name="password" id="password">
+            <br>
+            <button id="button_click">+ add boat</button>
+        </form>
+   </div>
+
+   <div class="displaying_message">
+    
+   </div>
+
+   
+
+   
+    
+</body>
+</html>

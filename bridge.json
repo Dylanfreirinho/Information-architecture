@@ -1,0 +1,7 @@
+{
+    "RDM_brug" : {
+        "modules" : {
+            "communicatie" : "aquastorm/RDM_brug/modules/communicatie/#"
+        }
+    }
+}

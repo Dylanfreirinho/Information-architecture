@@ -1,0 +1,30 @@
+{
+    "eindmaas": {
+        "modules" : {
+            "UART_in" : "aquastorm/eindmaas/modules/UART_in/#",
+            "Rudder" : "aquastorm/eindmaas/modules/Rudder/#",
+            "Propulsion" : "aquastorm/eindmaas/modules/Propulsion/#",
+            "NMEA" : "aquastorm/eindmaas/modules/NMEA/#",
+            "RC_Acc" : "aquastorm/eindmaas/modules/RC_Acc/#",
+            "input_selection" : "aquastorm/eindmaas/modules/input_selection/#",
+            "communicatie" : "aquastorm/eindmaas/modules/communicatie/#",
+            "ultrasonic" : "aquastorm/eindmaas/modules/ultrasonic/#",
+            "Motions" : "aquastorm/eindmaas/modules/Motions/#"
+        }
+    },
+    "aquabot1" : {
+        "modules" : {
+            "NMEA" : "aquastorm/aquabot1/modules/NMEA/#"
+        }
+    },
+    "aquabot3": {
+        "modules" : {
+            "NMEA" : "aquastorm/aquabot3/modules/NMEA/#",
+            "communicatie" : "aquastorm/aquabot3/modules/communicatie/#",
+            "motions" : "aquastorm/aquabot3/modules/motions/#",
+            "weather" : "aquastorm/aquabot3/modules/weather/#",
+            "system_control" : "aquastorm/aquabot3/modules/system_control/#",
+            "propulsion" :"aquastorm/aquabot3/modules/propulsion/#"
+        }
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "connections" : [
+        {
+            "id" : 1,
+            "name": "Bridge_1",
+            "broker": "localhost",
+            "port": 1883,
+            "username": "",
+            "password": ""
+        },
+        {
+            "id": 2,
+            "name": "ship1",
+            "broker": "localhost",
+            "port": 1883,
+            "username": "",
+            "password": ""
+        }
+    ]
+}
